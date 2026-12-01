@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tidyware-app/henrycrawl-domain-contacts-mcp",
+  "title": "HenryCrawl Domain, Contacts & Phone Specs MCP",
+  "description": "Bulk domain RDAP/DNS lookups, company contacts from websites, smartphone specs as JSON. $9/mo.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/tidyware-app/henrycrawl-domain-contacts-mcp",
+  "repository": {
+    "url": "https://github.com/tidyware-app/henrycrawl-domain-contacts-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://henrycrawl-ecommerce-mcp.henrycrawl.workers.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your HenryCrawl license key as 'Bearer <key>'. Phone & Domain API plan $9/month (1,000 credits): https://buy.polar.sh/polar_cl_OsXEChLzzgouv7mFioa9iVvPte1yNtI0dXqxz3wT1m1",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
